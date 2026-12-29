@@ -11,7 +11,7 @@ app.get('/length', (req, res) => {
     res.render('length');
 });
 
-app.get('/weight', (req, res) => {
+app.get('/weight ', (req, res) => {
     res.render('weight');
 });
 
