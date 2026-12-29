@@ -6,6 +6,26 @@
     <title>Document</title>
 </head>
 <body>
-    pjdjsop
+    <H1>Temperature Conversion</H1>
+    <form action="/convert-temperature" method="POST">
+        <input type="number" name="value" placeholder="Enter value">
+        <select name="from">
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+            <option value="kelvin">Kelvin</option>
+        </select>
+        to
+        <select name="to">
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+            <option value="kelvin">Kelvin</option>
+        </select>
+        <button type="submit" >Convert</button>
+    </form>
+        <% if (typeof result !== 'undefined') { %>
+        <script>
+            alert("Converted Temperature: <%= result %>");
+        </script>
+    <% } %>
 </body>
 </html>

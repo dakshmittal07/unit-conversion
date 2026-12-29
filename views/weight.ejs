@@ -6,6 +6,30 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>jj</h1>
+    <H1>Weight Conversion</H1>
+    <form action="/convert-weight" method="POST">
+        <input type="number" name="value" placeholder="Enter value">
+        <select name="from">
+            <option value="kilogram">Kilogram</option>
+            <option value="gram">Gram</option>
+            <option value="milligram">Milligram</option>
+            <option value="pound">Pound</option>
+            <option value="ounce">Ounce</option>
+        </select>
+        to
+        <select name="to">
+            <option value="kilogram">Kilogram</option>
+            <option value="gram">Gram</option>
+            <option value="milligram">Milligram</option>
+            <option value="pound">Pound</option>
+            <option value="ounce">Ounce</option>
+        </select>
+        <button type="submit" >Convert</button>
+    </form>
+        <% if (typeof result !== 'undefined') { %>
+        <script>
+            alert("Converted Weight: <%= result %>");
+        </script>
+    <% } %>
 </body>
 </html>

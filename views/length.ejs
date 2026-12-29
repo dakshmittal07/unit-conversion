@@ -7,21 +7,27 @@
 </head>
 <body>
     <H1>Length Conversion</H1>
-    <form action="/length" method="POST">
+    <form action="/convert-length" method="POST">
         <input type="number" name="value" placeholder="Enter value">
-        <select name="fromUnit">
+        <select name="from">
             <option value="meter">Meter</option>
             <option value="kilometer">Kilometer</option>
             <option value="centimeter">Centimeter</option>
             <option value="millimeter">Millimeter</option>
         </select>
         to
-        <select name="toUnit">
+        <select name="to">
             <option value="meter">Meter</option>
             <option value="kilometer">Kilometer</option>
             <option value="centimeter">Centimeter</option>
             <option value="millimeter">Millimeter</option>
         </select>
         <button type="submit" >Convert</button>
+    </form>
+    <% if (typeof result !== 'undefined') { %>
+        <script>
+            alert("Converted Length: <%= result %>");
+        </script>
+    <% } %>
 </body>
 </html>
